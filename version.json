@@ -1,0 +1,10 @@
+{
+  "version": "1.0.14",
+  "versionCode": 14,
+  "minNativeVersionCode": 14,
+  "bundleVersion": "1.0.14",
+  "title": "تحديث SAIFCOM 1.0.14 — التحديث التلقائي الصامت للمزارعين",
+  "notes": "تفعيل التحديث التلقائي الصامت داخل التطبيق (OTA) لهواتف المزارعين دون الحاجة لإعادة تثبيت APK في كل مرة، مع الحماية التلقائية ضد الأعطال والعمل دون إنترنت.",
+  "bundleUrl": "https://github.com/saif1997a/saifcom-releases/releases/latest/download/saifcom-web-bundle.zip",
+  "apkUrl": "https://github.com/saif1997a/saifcom-releases/releases/latest/download/SAIFCOM.apk"
+}
