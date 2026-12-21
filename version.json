@@ -1,10 +1,10 @@
 {
-  "version": "1.0.14",
-  "versionCode": 14,
+  "version": "1.0.15",
+  "versionCode": 15,
   "minNativeVersionCode": 14,
-  "bundleVersion": "1.0.14",
-  "title": "تحديث SAIFCOM 1.0.14 — التحديث التلقائي الصامت للمزارعين",
-  "notes": "تفعيل التحديث التلقائي الصامت داخل التطبيق (OTA) لهواتف المزارعين دون الحاجة لإعادة تثبيت APK في كل مرة، مع الحماية التلقائية ضد الأعطال والعمل دون إنترنت.",
+  "bundleVersion": "1.0.15",
+  "title": "تحديث SAIFCOM 1.0.15 — تفعيل المساعد الزراعي الذكي",
+  "notes": "إصلاح وتفعيل المساعد الزراعي الذكي بالكامل، ربط الخادم الإنتاجي، دعم المحادثة المتتابعة مع حفظ السياق، تفعيل تفاعل شخصية المحصول وأزرار الأسئلة السريعة، وتحسين معالجة الأخطاء والاتصال.",
   "bundleUrl": "https://github.com/saif1997a/saifcom-releases/releases/latest/download/saifcom-web-bundle.zip",
   "apkUrl": "https://github.com/saif1997a/saifcom-releases/releases/latest/download/SAIFCOM.apk"
 }
