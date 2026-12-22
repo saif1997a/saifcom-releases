@@ -1,10 +1,10 @@
 {
-  "version": "1.0.17",
-  "versionCode": 17,
-  "minNativeVersionCode": 14,
-  "bundleVersion": "1.0.17",
-  "title": "تحديث SAIFCOM 1.0.17 — إلغاء قفل الدخول والتفعيل",
-  "notes": "إلغاء قفل الدخول ورمز التفعيل من التطبيق والخادم بالكامل ليفتح SAIFCOM مباشرة بدون طلب رمز، مع الاحتفاظ بكل تحسينات الإصدار 1.0.16 للمساعد الزراعي الذكي والواجهة.",
+  "version": "1.0.18",
+  "versionCode": 18,
+  "minNativeVersionCode": 18,
+  "bundleVersion": "1.0.18",
+  "title": "تحديث SAIFCOM 1.0.18 — تفعيل البحث الصوتي الأصلي (احچي ويا النبات)",
+  "notes": "إضافة محرك التعرّف على الصوت الأصلي لأندرويد (SaifcomSpeech عبر RecognizerIntent) باللغة العربية ar-IQ ليعمل زر «احچي ويا النبات» داخل التطبيق مباشرة، مع بقاء دعم Web Speech API في المتصفحات.",
   "bundleUrl": "https://github.com/saif1997a/saifcom-releases/releases/latest/download/saifcom-web-bundle.zip",
   "apkUrl": "https://github.com/saif1997a/saifcom-releases/releases/latest/download/SAIFCOM.apk"
 }
