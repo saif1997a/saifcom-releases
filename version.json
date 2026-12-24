@@ -1,10 +1,10 @@
 {
-  "version": "1.0.18",
-  "versionCode": 18,
+  "version": "1.0.19",
+  "versionCode": 19,
   "minNativeVersionCode": 18,
-  "bundleVersion": "1.0.18",
-  "title": "تحديث SAIFCOM 1.0.18 — تفعيل البحث الصوتي الأصلي (احچي ويا النبات)",
-  "notes": "إضافة محرك التعرّف على الصوت الأصلي لأندرويد (SaifcomSpeech عبر RecognizerIntent) باللغة العربية ar-IQ ليعمل زر «احچي ويا النبات» داخل التطبيق مباشرة، مع بقاء دعم Web Speech API في المتصفحات.",
+  "bundleVersion": "1.0.19",
+  "title": "تحديث SAIFCOM 1.0.19 — إصلاح قسم القياسات وترتيب المحاصيل وأيقونات SVG",
+  "notes": "إصلاح كامل لقسم القياسات بالكاميرا (تفعيل الكاميرا المباشرة، التغطية الخضراء التلقائية، العدّ والزاوية بدون معايرة)، إعادة ترتيب المحاصيل بالمجموعات أولاً في الرئيسية والقياسات، وتصميم أيقونات SVG ملوّنة مستقلة لكل محصول.",
   "bundleUrl": "https://github.com/saif1997a/saifcom-releases/releases/latest/download/saifcom-web-bundle.zip",
   "apkUrl": "https://github.com/saif1997a/saifcom-releases/releases/latest/download/SAIFCOM.apk"
 }
