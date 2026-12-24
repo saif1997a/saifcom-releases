@@ -1,10 +1,10 @@
 {
-  "version": "1.0.21",
-  "versionCode": 21,
+  "version": "1.0.22",
+  "versionCode": 22,
   "minNativeVersionCode": 20,
-  "bundleVersion": "1.0.21",
-  "title": "تحديث SAIFCOM 1.0.21 — إصلاح Failed to fetch في اسأل النبات",
-  "notes": "تحسين مهلة الاتصال بالخادم لتجنب انقطاع Failed to fetch، توجيه طلبات أندرويد مباشرة للخادم الحي، وتعريب رسالة خطأ الشبكة.",
+  "bundleVersion": "1.0.22",
+  "title": "تحديث SAIFCOM 1.0.22 — تطوير الرد المجاني الفوري",
+  "notes": "ترقية الإرشاد الزراعي المجاني الفوري (الاصفرار، الذبول، الري، التسميد، الآفات والأمراض) ليطابق صيغ الأسئلة بالعربية ويعطي توصيات عملية حتى عند انشغال خادم الذكاء أو بدون إنترنت.",
   "bundleUrl": "https://github.com/saif1997a/saifcom-releases/releases/latest/download/saifcom-web-bundle.zip",
   "apkUrl": "https://github.com/saif1997a/saifcom-releases/releases/latest/download/SAIFCOM.apk"
 }
